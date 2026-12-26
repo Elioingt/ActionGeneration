@@ -1,0 +1,85 @@
+# 本地协作说明：保留在工作区，不提交到 Git
+AGENTS.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 环境变量与密钥
+.env
+.env.*
+*.pem
+*.key
+
+# IDE 与操作系统文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 数据集、特征缓存与实验产物
+/data/
+/datasets/
+/features/
+/cache/
+/outputs/
+/runs/
+/wandb/
+/lightning_logs/
+/checkpoints/
+/weights/
+/models/
+
+# 常见模型与中间数据文件
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.ort
+*.tflite
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+
+# 动作、音频与视频原始数据
+*.bvh
+*.fbx
+*.glb
+*.gltf
+*.wav
+*.flac
+*.mp3
+*.mp4
+*.avi
+*.mov
+
+# 日志、临时文件与文档构建产物
+*.log
+*.tmp
+*.bak
+~$*.docx
+~$*.xlsx
+~$*.pptx
+/_build/
+/_render/
+
